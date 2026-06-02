@@ -1,0 +1,180 @@
+.register-container {
+  display: flex;
+  height: 100vh;
+  background: #f7f6f3;
+}
+
+/* LEFT SIDE */
+
+.left-section {
+  flex: 1;
+  position: relative;
+
+  background: url('/assets/images/login-bg.webp');
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.28);
+}
+
+.content {
+  position: relative;
+  z-index: 2;
+
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  padding-left: 65px;
+
+  color: white;
+}
+
+.content h1 {
+  font-size: 70px;
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.content p {
+  margin-top: 25px;
+
+  width: 420px;
+
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.line {
+  width: 80px;
+  height: 5px;
+
+  background: #d7f5d5;
+
+  margin-top: 25px;
+
+  border-radius: 20px;
+}
+
+/* RIGHT SIDE */
+
+.right-section {
+  flex: 1;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.register-card {
+  width: 500px;
+
+  background: white;
+
+  border-radius: 30px;
+
+  padding: 35px;
+
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.12);
+}
+
+.register-card h2 {
+  font-size: 36px;
+  font-weight: 700;
+
+  margin-bottom: 8px;
+}
+
+.register-card h2 span {
+  font-size: 30px;
+}
+
+.subtitle {
+  color: #6c757d;
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+
+  font-weight: 600;
+
+  margin-bottom: 8px;
+}
+
+.input-group-text {
+  background: white;
+}
+
+.form-control {
+  height: 50px;
+  border-radius: 14px;
+}
+
+.mb-3 {
+  margin-bottom: 15px !important;
+}
+
+.mb-4 {
+  margin-bottom: 20px !important;
+}
+
+.register-btn {
+  background: #5c8d56;
+  color: white;
+
+  height: 55px;
+
+  border: none;
+
+  border-radius: 14px;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  transition: 0.3s;
+}
+
+.register-btn:hover {
+  background: #4f7b4a;
+  color: white;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.login-link a {
+  color: #5c8d56;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+  .left-section {
+    display: none;
+  }
+
+  .right-section {
+    flex: 1;
+  }
+
+  .register-card {
+    width: 90%;
+    max-width: 500px;
+  }
+}

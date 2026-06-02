@@ -1,0 +1,95 @@
+<div class="add-product-container">
+
+  <div class="form-card">
+
+    <h2>Edit Product</h2>
+
+    <p class="subtitle">
+      Update product details
+    </p>
+
+    <form (ngSubmit)="updateProduct()">
+
+      <div class="mb-3">
+
+        <label>Product Name</label>
+
+        <input
+          type="text"
+          class="form-control"
+          [(ngModel)]="product.name"
+          name="name">
+
+      </div>
+
+      <div class="mb-3">
+
+        <label>Price</label>
+
+        <input
+          type="number"
+          class="form-control"
+          [(ngModel)]="product.price"
+          name="price">
+
+      </div>
+
+      <div class="mb-3">
+
+        <label>Category</label>
+
+        <input
+          type="text"
+          class="form-control"
+          [(ngModel)]="product.category"
+          name="category">
+
+      </div>
+
+      <div class="mb-3">
+
+        <label>Stock</label>
+
+        <input
+          type="number"
+          class="form-control"
+          [(ngModel)]="product.stock"
+          name="stock">
+
+      </div>
+
+      <div class="mb-4">
+
+        <label>Description</label>
+
+        <textarea
+          rows="4"
+          class="form-control"
+          [(ngModel)]="product.description"
+          name="description">
+        </textarea>
+
+      </div>
+
+      <div class="d-flex gap-3">
+
+        <button
+          type="submit"
+          class="save-btn w-50">
+          Update Product
+        </button>
+
+        <button
+          type="button"
+          routerLink="/dashboard"
+          class="btn btn-secondary w-50 py-3 rounded-3 fw-semibold shadow-sm">
+          Cancel
+        </button>
+
+      </div>
+
+    </form>
+
+  </div>
+
+</div>

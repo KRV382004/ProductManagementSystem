@@ -1,0 +1,124 @@
+<div class="login-container">
+
+  <div class="image-section">
+
+    <div class="overlay">
+
+      <div class="branding">
+
+        <h1>
+          Product<br>
+          Management<br>
+          System
+        </h1>
+
+        <p>
+          Organize your products,
+          manage inventory and
+          boost your business.
+        </p>
+
+        <div class="line"></div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <div class="form-section">
+
+    <div class="login-card">
+
+      <h2>Welcome back!</h2>
+
+      <p class="subtitle">
+        Login to your account
+      </p>
+
+      <form (ngSubmit)="onLogin()">
+
+        <div class="mb-3">
+
+          <label>Email</label>
+
+          <div class="input-group">
+
+            <span class="input-group-text">
+              <i class="bi bi-envelope"></i>
+            </span>
+
+            <input
+              type="email"
+              class="form-control"
+              placeholder="Enter your email"
+              name="email"
+              [(ngModel)]="loginData.email">
+
+          </div>
+
+        </div>
+
+        <div class="mb-3">
+
+          <label>Password</label>
+
+          <div class="input-group">
+
+            <span class="input-group-text">
+              <i class="bi bi-lock"></i>
+            </span>
+
+            <input
+              type="password"
+              class="form-control"
+              placeholder="Enter your password"
+              name="password"
+              [(ngModel)]="loginData.password">
+
+            <span class="input-group-text">
+              <i class="bi bi-eye"></i>
+            </span>
+
+          </div>
+
+        </div>
+
+        <div class="remember-row">
+
+          <div>
+            <input type="checkbox">
+            <span>Remember me</span>
+          </div>
+
+          <a href="#">
+            Forgot password?
+          </a>
+
+        </div>
+
+        <button
+            type="submit"
+            class="btn login-btn w-100">
+
+            Login
+
+        </button>
+
+      </form>
+
+      <div class="register-link">
+
+        Don't have an account?
+
+        <a routerLink="/register">
+          Register here
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
